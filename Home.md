@@ -18,3 +18,4 @@ This output verifies that OpenJDK has been successfully installed.
 
 # Step 2 — Installing Hadoop
 With Java in place, we'll visit the page hadoop.apache.org to find the most recent stable release. Follow the binary for the current release:
+![](http://minhtuanvs.000webhostapp.com/github/Untitled-1.jpg)
