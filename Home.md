@@ -14,23 +14,23 @@ This output verifies that OpenJDK has been successfully installed.
 
 # Step 2 — Installing Hadoop
 With Java in place, we'll visit the page [Apache Hadoop](hadoop.apache.org) to find the most recent stable release. Follow the binary for the current release:<br>
-<image 1>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Ubuntu-Kali-LINUX/blob/master/ImageHadoopLinux/image/step2-1.jpg)
 
 On the next page, right-click and copy the link for the latest stable release binary.<br>
-<image 2>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Ubuntu-Kali-LINUX/blob/master/ImageHadoopLinux/image/step2-2.jpg)
 
 On the server, we'll use wget to fetch it: <br>
 `$ wget http://apache.mirrors.tds.net/hadoop/common/hadoop-2.9.1/hadoop2.9.1.tar.gz`<br>
 In order to make sure that the file we downloaded hasn't been altered, we'll do a quick check using
-SHA-256. Return the [https://dist.apache.org/repos/dist/release/hadoop/common/](releases pages), then follow the Apache link:<br>
-<image 3>
+SHA-256. Return the [releases pages](https://dist.apache.org/repos/dist/release/hadoop/common/), then follow the Apache link:<br>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Ubuntu-Kali-LINUX/blob/master/ImageHadoopLinux/image/step2-3.jpg)
 
 Enter the directory for the version you downloaded:<br>
-<image 4>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Ubuntu-Kali-LINUX/blob/master/ImageHadoopLinux/image/step2-4.jpg)
 
 Finally, locate the .mds file for the release you downloaded, then copy the link for the
 corresponding file:<br>
-<image 5>
+![](https://github.com/TuanHenry/Step-by-step-install-Hadoop-on-Ubuntu-Kali-LINUX/blob/master/ImageHadoopLinux/image/step2-5.jpg)
 
 Again, we'll right-click to copy the file location, then use wget to transfer the file:<br>
 `$ wget https://dist.apache.org/repos/dist/release/hadoop/common/hadoop-2.9.1/hadoop-2.9.1.tar.gz.mds`<br>
