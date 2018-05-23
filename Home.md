@@ -1,4 +1,6 @@
-Welcome to the Step-by-step-install-Hadoop-on-Ubuntu-Kali-LINUX wiki!
+Welcome to the Step-by-step-install-Hadoop-on-Ubuntu-Kali-LINUX wiki!<br>
+Youtube link: https://youtu.be/IgldJQH8wU8
+
 # Step 1 — Installing Java
 To get started, we'll update our package list:<br>
 `$ sudo apt-get update`<br>
